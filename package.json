@@ -1,0 +1,11 @@
+{
+  "name": "agenda-pagos-colombia",
+  "version": "1.0.0",
+  "description": "Festivos de Colombia, días hábiles y fechas de pagos recurrentes, sin dependencias.",
+  "type": "module",
+  "exports": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "author": "John Alejandro Pérez Pérez",
+  "license": "MIT"
+}
